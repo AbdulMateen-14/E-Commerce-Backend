@@ -52,12 +52,12 @@ db.products.createIndex({ price: 1, purchase_count: -1 }, { name: "price_popular
 
 5. API Endpoints:
 
-/products/search
-/products/similarity
-/products/hybrid
-/products/{product_id}/reviews
-/users/{user_id}/orders
-/orders/{order_id}
+    . /products/search
+    . /products/similarity
+    . /products/hybrid
+    . /products/{product_id}/reviews
+    . /users/{user_id}/orders
+    . /orders/{order_id}
 
 6. Dataset
     The MongoDB database was seeded using JSON data files for:
@@ -66,4 +66,5 @@ db.products.createIndex({ price: 1, purchase_count: -1 }, { name: "price_popular
         products.json
         orders.json
         reviews.json
+
         categories.json
