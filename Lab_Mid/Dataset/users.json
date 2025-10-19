@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Abdul Mateen",
+    "email": "mateen@example.com",
+    "location": "Lahore, Pakistan",
+    "purchase_history": []
+  },
+  {
+    "name": "Ali Raza",
+    "email": "ali.raza@example.com",
+    "location": "Karachi, Pakistan",
+    "purchase_history": []
+  },
+  {
+    "name": "Fatima Noor",
+    "email": "fatima.noor@example.com",
+    "location": "Islamabad, Pakistan",
+    "purchase_history": []
+  },
+  {
+    "name": "Hassan Ahmed",
+    "email": "hassan.ahmed@example.com",
+    "location": "Faisalabad, Pakistan",
+    "purchase_history": []
+  },
+  {
+    "name": "Ayesha Khan",
+    "email": "ayesha.khan@example.com",
+    "location": "Multan, Pakistan",
+    "purchase_history": []
+  }
+]

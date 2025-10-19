@@ -1,0 +1,57 @@
+[
+  {
+    "name": "HP Laptop 15s",
+    "description": "Intel i5 12th Gen, 8GB RAM, 512GB SSD",
+    "category": "Laptops",
+    "brand": "HP",
+    "price": 1200,
+    "rating": 4.5,
+    "stock": 25,
+    "popularity": 90,
+    "created_at": { "$date": "2025-09-15T10:00:00Z" }
+  },
+  {
+    "name": "Dell Inspiron 14",
+    "description": "Ryzen 5, 8GB RAM, 256GB SSD",
+    "category": "Laptops",
+    "brand": "Dell",
+    "price": 950,
+    "rating": 4.2,
+    "stock": 30,
+    "popularity": 120,
+    "created_at": { "$date": "2025-09-20T12:00:00Z" }
+  },
+  {
+    "name": "Apple MacBook Air M2",
+    "description": "M2 chip, 8GB RAM, 512GB SSD",
+    "category": "Laptops",
+    "brand": "Apple",
+    "price": 1600,
+    "rating": 4.8,
+    "stock": 15,
+    "popularity": 300,
+    "created_at": { "$date": "2025-08-25T11:00:00Z" }
+  },
+  {
+    "name": "Samsung Galaxy S23",
+    "description": "5G smartphone, 8GB RAM, 256GB Storage",
+    "category": "Mobiles",
+    "brand": "Samsung",
+    "price": 1100,
+    "rating": 4.8,
+    "stock": 50,
+    "popularity": 200,
+    "created_at": { "$date": "2025-10-01T09:00:00Z" }
+  },
+  {
+    "name": "iPhone 15 Pro",
+    "description": "A17 Pro chip, 256GB Storage",
+    "category": "Mobiles",
+    "brand": "Apple",
+    "price": 1800,
+    "rating": 4.9,
+    "stock": 20,
+    "popularity": 350,
+    "created_at": { "$date": "2025-09-10T13:00:00Z" }
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "name": "Laptops", "description": "All types of laptops and notebooks" },
+  { "name": "Mobiles", "description": "Smartphones and mobile devices" },
+  { "name": "Tablets", "description": "Android and iOS tablets" },
+  { "name": "Accessories", "description": "Laptop bags, chargers, and cables" },
+  { "name": "Headphones", "description": "Wired and wireless headphones" }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "user_id": { "$oid": "68f37b9252a66e804d5b070c" },
+    "product_id": { "$oid": "68f37b5d52a66e804d5b0708" },
+    "rating": 5,
+    "review_text": "Samsung Galaxy S23 is amazing! Super fast performance and battery lasts all day.",
+    "review_date": { "$date": "2025-10-10T10:00:00Z" }
+  },
+  {
+    "user_id": { "$oid": "68f37b9252a66e804d5b070d" },
+    "product_id": { "$oid": "68f37b5d52a66e804d5b0708" },
+    "rating": 4,
+    "review_text": "Overall great phone, but camera could be slightly better in low light.",
+    "review_date": { "$date": "2025-10-11T11:30:00Z" }
+  },
+  {
+    "user_id": { "$oid": "68f37b9252a66e804d5b070e" },
+    "product_id": { "$oid": "68f37b5d52a66e804d5b0709" },
+    "rating": 5,
+    "review_text": "The iPhone 15 Pro is perfect — performance, design, and camera are next level.",
+    "review_date": { "$date": "2025-10-12T13:00:00Z" }
+  },
+  {
+    "user_id": { "$oid": "68f37b9252a66e804d5b070f" },
+    "product_id": { "$oid": "68f37b5d52a66e804d5b0709" },
+    "rating": 5,
+    "review_text": "Loving the iPhone 15 Pro! Super smooth and camera quality is unbelievable.",
+    "review_date": { "$date": "2025-10-14T15:45:00Z" }
+  },
+  {
+    "user_id": { "$oid": "68f37b9252a66e804d5b070c" },
+    "product_id": { "$oid": "68f37b5d52a66e804d5b0709" },
+    "rating": 4,
+    "review_text": "Very premium phone, but battery drains a bit faster than expected.",
+    "review_date": { "$date": "2025-10-16T09:20:00Z" }
+  }
+]

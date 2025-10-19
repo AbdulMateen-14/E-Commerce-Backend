@@ -1,0 +1,42 @@
+[
+  {
+    "user_id": { "$oid": "68f37b9252a66e804d5b070b" },
+    "products": [
+      { "product_id": { "$oid": "68f37b5d52a66e804d5b0705" }, "quantity": 1, "price": 1200 }
+    ],
+    "total_cost": 1200,
+    "timestamp": { "$date": "2025-10-10T12:30:00Z" }
+  },
+  {
+    "user_id": { "$oid": "68f37b9252a66e804d5b070c" },
+    "products": [
+      { "product_id": { "$oid": "68f37b5d52a66e804d5b0706" }, "quantity": 1, "price": 950 }
+    ],
+    "total_cost": 950,
+    "timestamp": { "$date": "2025-10-14T15:00:00Z" }
+  },
+  {
+    "user_id": { "$oid": "68f37b9252a66e804d5b070d" },
+    "products": [
+      { "product_id": { "$oid": "68f37b5d52a66e804d5b0708" }, "quantity": 1, "price": 1100 }
+    ],
+    "total_cost": 1100,
+    "timestamp": { "$date": "2025-09-22T09:00:00Z" }
+  },
+  {
+    "user_id": { "$oid": "68f37b9252a66e804d5b070e" },
+    "products": [
+      { "product_id": { "$oid": "68f37b5d52a66e804d5b0709" }, "quantity": 1, "price": 1800 }
+    ],
+    "total_cost": 1800,
+    "timestamp": { "$date": "2025-10-02T10:00:00Z" }
+  },
+  {
+    "user_id": { "$oid": "68f37b9252a66e804d5b070f" },
+    "products": [
+      { "product_id": { "$oid": "68f37b5d52a66e804d5b0707" }, "quantity": 1, "price": 1600 }
+    ],
+    "total_cost": 1600,
+    "timestamp": { "$date": "2025-10-17T18:00:00Z" }
+  }
+]
